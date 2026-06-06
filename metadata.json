@@ -1,0 +1,6 @@
+{
+  "name": "Rotli",
+  "description": "Premium multi-cuisine restaurant application with interactive reservations, categorized menus, simulated booking, and feedback system powered by Room database storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
